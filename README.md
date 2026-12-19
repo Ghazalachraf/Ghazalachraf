@@ -2,7 +2,11 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,100:3730a3&height=120&section=header&fontSize=40&fontColor=ffffff&animation=fadeIn" width="100%"/>
 
-<img src="https://github.com/Ghazalachraf.png" width="100" style="border-radius:50%;border:3px solid #a78bfa;" alt="Achraf Ghazal"/>
+<a href="https://github.com/Ghazalachraf" target="_blank">
+  <img src="https://raw.githubusercontent.com/Ghazalachraf/Ghazalachraf/main/assets/hi-card.svg" width="100%" alt="Hi, I'm Achraf! Full-Stack Developer"/>
+</a>
+
+<a href="https://github.com/Ghazalachraf">GitHub</a> · <a href="https://achrafghazal.com">Website</a>
 
 <h1>Achraf Ghazal</h1>
 
