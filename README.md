@@ -60,11 +60,11 @@
 
 <br/>
 
-<img src="https://skillicons.dev/icons?i=laravel,react,nodejs,bootstrap,sass,nextjs,tailwind&perline=7" />
+<img src="https://skillicons.dev/icons?i=nodejs,bootstrap,sass&perline=3" />
 
 <br/>
 
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,supabase&perline=6" />
+<img src="https://skillicons.dev/icons?i=mysql,mongodb&perline=2" />
 &nbsp;
 <img src="https://mariadb.com/wp-content/uploads/2019/11/mariadb-logo-vert_blue-transparent.png" height="50" alt="MariaDB"/>
 &nbsp;
