@@ -15,7 +15,7 @@
 <br/>
 
 <a href="https://achrafghazal.com" target="_blank">
-  <img src="https://img.icons8.com/fluency/64/domain.png" alt="Portfolio"/>
+  <img src="https://img.shields.io/badge/Portfolio-3730a3?style=for-the-badge&logoColor=white" alt="Portfolio"/>
 </a>
 &nbsp;&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/achraf-ghazal-16a51333a/" target="_blank">
@@ -38,15 +38,19 @@
 
 ---
 
-## Technologies
+## Core stack
 
 <div align="center">
 
-<b>Core stack</b>
-
 <img src="https://skillicons.dev/icons?i=ts,nextjs,react,tailwind,supabase,postgres,laravel&perline=7" />
 
-<br/>
+</div>
+
+---
+
+## Technologies
+
+<div align="center">
 
 <img src="https://skillicons.dev/icons?i=python,javascript,php,java,html,css&perline=6" />
 
