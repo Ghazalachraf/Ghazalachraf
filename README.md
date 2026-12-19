@@ -55,19 +55,19 @@
 <div align="center">
 
 <a href="https://github.com/Ghazalachraf/Nexa-Achraf" target="_blank">
-  <img src="https://raw.githubusercontent.com/Ghazalachraf/Ghazalachraf/main/assets/repo-nexa.svg?v=1" width="100%" alt="Nexa repository"/>
+  <img src="https://raw.githubusercontent.com/Ghazalachraf/Ghazalachraf/main/assets/repo-nexa.svg?v=3" width="100%" alt="Nexa repository"/>
 </a>
 
 <a href="https://github.com/Ghazalachraf/residence-suisse-ifrane" target="_blank">
-  <img src="https://raw.githubusercontent.com/Ghazalachraf/Ghazalachraf/main/assets/repo-residence-suisse.svg?v=1" width="100%" alt="Résidence Suisse repository"/>
+  <img src="https://raw.githubusercontent.com/Ghazalachraf/Ghazalachraf/main/assets/repo-residence-suisse.svg?v=3" width="100%" alt="Résidence Suisse repository"/>
 </a>
 
 <a href="https://github.com/Ghazalachraf/Cadenza" target="_blank">
-  <img src="https://raw.githubusercontent.com/Ghazalachraf/Ghazalachraf/main/assets/repo-cadenza.svg?v=1" width="100%" alt="Cadenza repository"/>
+  <img src="https://raw.githubusercontent.com/Ghazalachraf/Ghazalachraf/main/assets/repo-cadenza.svg?v=3" width="100%" alt="Cadenza repository"/>
 </a>
 
 <a href="https://github.com/Ghazalachraf/Dr_Polle" target="_blank">
-  <img src="https://raw.githubusercontent.com/Ghazalachraf/Ghazalachraf/main/assets/repo-dr-polle.svg?v=1" width="100%" alt="Dr Polle repository"/>
+  <img src="https://raw.githubusercontent.com/Ghazalachraf/Ghazalachraf/main/assets/repo-dr-polle.svg?v=3" width="100%" alt="Dr Polle repository"/>
 </a>
 
 <a href="https://github.com/Ghazalachraf/Adfectus_redesign" target="_blank">
