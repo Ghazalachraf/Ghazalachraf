@@ -58,9 +58,7 @@
   <img src="https://raw.githubusercontent.com/Ghazalachraf/Ghazalachraf/main/assets/repo-nexa.svg?v=3" width="100%" alt="Nexa repository"/>
 </a>
 
-<a href="https://github.com/Ghazalachraf/residence-suisse-ifrane" target="_blank">
-  <img src="https://raw.githubusercontent.com/Ghazalachraf/Ghazalachraf/main/assets/repo-residence-suisse.svg?v=3" width="100%" alt="Résidence Suisse repository"/>
-</a>
+<img src="https://raw.githubusercontent.com/Ghazalachraf/Ghazalachraf/main/assets/repo-residence-suisse.svg?v=4" width="100%" alt="Résidence Suisse repository"/>
 
 <a href="https://github.com/Ghazalachraf/Cadenza" target="_blank">
   <img src="https://raw.githubusercontent.com/Ghazalachraf/Ghazalachraf/main/assets/repo-cadenza.svg?v=3" width="100%" alt="Cadenza repository"/>
