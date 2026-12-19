@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,100:3730a3&height=120&section=header&fontSize=40&fontColor=ffffff&animation=fadeIn" width="100%"/>
 
 <a href="https://github.com/Ghazalachraf" target="_blank">
-  <img src="https://raw.githubusercontent.com/Ghazalachraf/Ghazalachraf/main/assets/hi-card.svg" width="100%" alt="Hi, I'm Achraf! Full-Stack Developer. Core stack and applied AI"/>
+  <img src="https://raw.githubusercontent.com/Ghazalachraf/Ghazalachraf/main/assets/hi-card.svg?v=2" width="100%" alt="Hi, I'm Achraf! Full-Stack Developer. Core stack and applied AI"/>
 </a>
 
 <img src="https://raw.githubusercontent.com/Ghazalachraf/Ghazalachraf/main/assets/identity.svg" width="100%" alt="Achraf Ghazal, Full-Stack Engineer, Rabat, Maroc"/>
