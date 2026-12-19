@@ -10,7 +10,7 @@
 
 <h1>Achraf Ghazal</h1>
 
-**Full-Stack Engineer ·Rabat, Maroc**
+**Full-Stack Engineer · Rabat, Maroc**
 
 <br/>
 
@@ -19,88 +19,36 @@
 <br/>
 
 <a href="https://achrafghazal.com" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio-3730a3?style=for-the-badge&logoColor=white" alt="Portfolio"/>
+  <img src="https://raw.githubusercontent.com/Ghazalachraf/Ghazalachraf/main/assets/link-portfolio.svg" height="44" alt="Portfolio"/>
 </a>
-&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/achraf-ghazal-16a51333a/" target="_blank">
-  <img src="https://img.icons8.com/fluency/64/linkedin.png" alt="LinkedIn"/>
+  <img src="https://raw.githubusercontent.com/Ghazalachraf/Ghazalachraf/main/assets/link-linkedin.svg" height="44" alt="LinkedIn"/>
 </a>
-&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;
 <a href="mailto:achraf.ghazal.it@gmail.com" target="_blank">
-  <img src="https://img.icons8.com/fluency/64/gmail-new.png" alt="Email"/>
+  <img src="https://raw.githubusercontent.com/Ghazalachraf/Ghazalachraf/main/assets/link-email.svg" height="44" alt="Email"/>
 </a>
-&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;
 <a href="https://github.com/Ghazalachraf" target="_blank">
-  <img src="https://img.icons8.com/fluency/64/github.png" alt="GitHub"/>
+  <img src="https://raw.githubusercontent.com/Ghazalachraf/Ghazalachraf/main/assets/link-github.svg" height="44" alt="GitHub"/>
 </a>
-&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;
 <a href="https://www.instagram.com/achraf.gzl" target="_blank">
-  <img src="https://img.icons8.com/fluency/64/instagram-new.png" alt="Instagram"/>
+  <img src="https://raw.githubusercontent.com/Ghazalachraf/Ghazalachraf/main/assets/link-instagram.svg" height="44" alt="Instagram"/>
 </a>
 
 </div>
 
 ---
 
-## Core stack
-
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=ts,nextjs,react,tailwind,supabase,postgres,laravel&perline=7" />
-
-</div>
-
----
-
-## Technologies
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,javascript,php,java,html,css&perline=6" />
+<img src="https://raw.githubusercontent.com/Ghazalachraf/Ghazalachraf/main/assets/core-stack.svg" width="100%" alt="Core stack: TypeScript, Next.js, React, Tailwind CSS, Supabase, PostgreSQL, Laravel"/>
 
 <br/>
 
-<img src="https://skillicons.dev/icons?i=nodejs,bootstrap,sass&perline=3" />
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=mysql,mongodb&perline=2" />
-&nbsp;
-<img src="https://mariadb.com/wp-content/uploads/2019/11/mariadb-logo-vert_blue-transparent.png" height="50" alt="MariaDB"/>
-&nbsp;
-<img src="https://img.icons8.com/color/64/oracle-logo.png" alt="Oracle"/>
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=figma,git,linux,docker&perline=6" />
-&nbsp;
-<img src="https://img.icons8.com/color/64/jira.png" alt="Jira"/>
-&nbsp;
-<img src="https://img.icons8.com/color/64/google-analytics.png" alt="Google Analytics"/>
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=wordpress&perline=6" />
-&nbsp;
-<img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/Odoo_Official_Logo.png" height="50" alt="Odoo"/>
-&nbsp;
-<img src="https://img.shields.io/badge/PrestaShop-DF0067?style=for-the-badge&logo=prestashop&logoColor=white"/>
-&nbsp;
-<img src="https://img.shields.io/badge/Bedrock-45ADA8?style=for-the-badge&logo=wordpress&logoColor=white"/>
-
-<br/>
-
-<img src="https://img.shields.io/badge/Agile-4f46e5?style=for-the-badge&logo=scrumalliance&logoColor=white"/>
-&nbsp;
-<img src="https://img.shields.io/badge/Scrum-7c3aed?style=for-the-badge&logo=scrumalliance&logoColor=white"/>
-&nbsp;
-<img src="https://img.shields.io/badge/Kanban-a78bfa?style=for-the-badge&logo=jira&logoColor=white"/>
-&nbsp;
-<img src="https://img.shields.io/badge/SEO-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
-&nbsp;
-<img src="https://img.shields.io/badge/SWOT-6366f1?style=for-the-badge&logoColor=white"/>
-&nbsp;
-<img src="https://img.shields.io/badge/Benchmarking-3730a3?style=for-the-badge&logoColor=white"/>
+<img src="https://raw.githubusercontent.com/Ghazalachraf/Ghazalachraf/main/assets/technologies.svg" width="100%" alt="Technologies: Python, JavaScript, PHP, Java, HTML5, CSS3, Node.js, Bootstrap, Sass, MySQL, MongoDB, MariaDB, Oracle, Figma, Git, Linux, Docker, Jira, Google Analytics, WordPress, Bedrock, PrestaShop, Odoo, Agile, Scrum, Kanban, SEO, SWOT, Benchmarking"/>
 
 </div>
 

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="141" height="48" viewBox="0 0 141 48" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="LinkedIn">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0b12"/><stop offset="1" stop-color="#1e1a5c"/></linearGradient></defs>
+<rect x="1" y="1" width="139" height="46" rx="23.0" fill="url(#bg)" stroke="#4f46e5" stroke-opacity="0.7" stroke-width="2"/>
+<image x="18" y="11.0" width="26" height="26" xlink:href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cGF0aCBmaWxsPSIjMDA3NmIyIiBkPSJNMTE2IDNIMTJhOC45MSA4LjkxIDAgMCAwLTkgOC44djEwNC40MmE4LjkxIDguOTEgMCAwIDAgOSA4Ljc4aDEwNGE4LjkzIDguOTMgMCAwIDAgOS04LjgxVjExLjc3QTguOTMgOC45MyAwIDAgMCAxMTYgMyIvPjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik0yMS4wNiA0OC43M2gxOC4xMVYxMDdIMjEuMDZ6bTkuMDYtMjlhMTAuNSAxMC41IDAgMSAxLTEwLjUgMTAuNDkgMTAuNSAxMC41IDAgMCAxIDEwLjUtMTAuNDltMjAuNDEgMjloMTcuMzZ2OGguMjRjMi40Mi00LjU4IDguMzItOS40MSAxNy4xMy05LjQxQzEwMy42IDQ3LjI4IDEwNyA1OS4zNSAxMDcgNzV2MzJIODguODlWNzguNjVjMC02Ljc1LS4xMi0xNS40NC05LjQxLTE1LjQ0cy0xMC44NyA3LjM2LTEwLjg3IDE1VjEwN0g1MC41M3oiLz48L3N2Zz4="/>
+<text x="54" y="29.5" font-size="15.5" font-weight="700" fill="#f1f5f9">LinkedIn</text>
+</svg>
