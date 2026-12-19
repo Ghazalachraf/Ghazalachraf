@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,100:3730a3&height=120&section=header&fontSize=40&fontColor=ffffff&animation=fadeIn" width="100%"/>
 
 <a href="https://github.com/Ghazalachraf" target="_blank">
-  <img src="https://raw.githubusercontent.com/Ghazalachraf/Ghazalachraf/main/assets/hi-card.svg?v=4" width="100%" alt="Hi, I'm Achraf! Full-Stack Developer. Core stack and applied AI"/>
+  <img src="https://raw.githubusercontent.com/Ghazalachraf/Ghazalachraf/154918bb6754872eb5288b37120d38d67da020ea/assets/hi-card.svg" width="100%" alt="Hi, I'm Achraf! Full-Stack Developer. Core stack and applied AI"/>
 </a>
 
 <img src="https://raw.githubusercontent.com/Ghazalachraf/Ghazalachraf/main/assets/identity.svg" width="100%" alt="Achraf Ghazal, Full-Stack Engineer, Rabat, Maroc"/>
@@ -36,7 +36,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Ghazalachraf/Ghazalachraf/main/assets/technologies.svg?v=2" width="100%" alt="Technologies: Python, JavaScript, PHP, Java, HTML5, CSS3, Node.js, Bootstrap, Sass, MySQL, MongoDB, MariaDB, Oracle, Figma, Git, Linux, Docker, Jira, Google Analytics, WordPress, Bedrock, PrestaShop, Odoo, Agile, Scrum, Kanban, SEO, SWOT, Benchmarking"/>
+<img src="https://raw.githubusercontent.com/Ghazalachraf/Ghazalachraf/154918bb6754872eb5288b37120d38d67da020ea/assets/technologies.svg" width="100%" alt="Technologies: Python, JavaScript, PHP, Java, HTML5, CSS3, Node.js, Bootstrap, Sass, MySQL, MongoDB, MariaDB, Oracle, Figma, Git, Linux, Docker, Jira, Google Analytics, WordPress, Bedrock, PrestaShop, Odoo, Agile, Scrum, Kanban, SEO, SWOT, Benchmarking"/>
 
 </div>
 
