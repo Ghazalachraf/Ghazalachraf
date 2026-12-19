@@ -42,6 +42,12 @@
 
 <div align="center">
 
+<b>Core stack</b>
+
+<img src="https://skillicons.dev/icons?i=ts,nextjs,react,tailwind,supabase,postgres,laravel&perline=7" />
+
+<br/>
+
 <img src="https://skillicons.dev/icons?i=python,javascript,php,java,html,css&perline=6" />
 
 <br/>
