@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="200" viewBox="0 0 960 200" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="Achraf Ghazal, Full-Stack Engineer, Rabat, Maroc">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0b12"/><stop offset="1" stop-color="#1e1a5c"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#a78bfa" fill-opacity="0.18"/></pattern>
+<clipPath id="card"><rect width="960" height="200" rx="26"/></clipPath></defs>
+<style>@keyframes k0{0%,0.0%{opacity:0}2.0%,23.0%{opacity:1}25.0%,100%{opacity:0}}.l0{opacity:0;animation:k0 12s infinite}@keyframes k1{0%,25.0%{opacity:0}27.0%,48.0%{opacity:1}50.0%,100%{opacity:0}}.l1{opacity:0;animation:k1 12s infinite}@keyframes k2{0%,50.0%{opacity:0}52.0%,73.0%{opacity:1}75.0%,100%{opacity:0}}.l2{opacity:0;animation:k2 12s infinite}@keyframes k3{0%,75.0%{opacity:0}77.0%,98.0%{opacity:1}100.0%,100%{opacity:0}}.l3{opacity:0;animation:k3 12s infinite}</style>
+<g clip-path="url(#card)"><rect width="960" height="200" fill="url(#bg)"/><rect width="960" height="200" fill="url(#dots)"/></g>
+<rect x="1" y="1" width="958" height="198" rx="25" fill="none" stroke="#4f46e5" stroke-opacity="0.55" stroke-width="2"/>
+<text x="480" y="78" font-size="46" font-weight="800" text-anchor="middle" fill="#ffffff">Achraf Ghazal</text>
+<rect x="450" y="92" width="60" height="4" rx="2" fill="#a78bfa"/>
+<text x="480" y="128" font-size="19" font-weight="600" text-anchor="middle" fill="#c4b5fd">Full-Stack Engineer · Rabat, Maroc</text>
+<text class="l0" x="480" y="168" font-size="20" font-family="Fira Code, Consolas, monospace" text-anchor="middle" fill="#a78bfa">Full-Stack Engineer</text><text class="l1" x="480" y="168" font-size="20" font-family="Fira Code, Consolas, monospace" text-anchor="middle" fill="#a78bfa">Next.js · TypeScript · Supabase</text><text class="l2" x="480" y="168" font-size="20" font-family="Fira Code, Consolas, monospace" text-anchor="middle" fill="#a78bfa">Applied AI for freelance projects</text><text class="l3" x="480" y="168" font-size="20" font-family="Fira Code, Consolas, monospace" text-anchor="middle" fill="#a78bfa">Open to freelance &amp; collaboration</text>
+</svg>

@@ -3,18 +3,10 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,100:3730a3&height=120&section=header&fontSize=40&fontColor=ffffff&animation=fadeIn" width="100%"/>
 
 <a href="https://github.com/Ghazalachraf" target="_blank">
-  <img src="https://raw.githubusercontent.com/Ghazalachraf/Ghazalachraf/main/assets/hi-card.svg" width="100%" alt="Hi, I'm Achraf! Full-Stack Developer"/>
+  <img src="https://raw.githubusercontent.com/Ghazalachraf/Ghazalachraf/main/assets/hi-card.svg" width="100%" alt="Hi, I'm Achraf! Full-Stack Developer. Core stack and applied AI"/>
 </a>
 
-<a href="https://github.com/Ghazalachraf">GitHub</a> · <a href="https://achrafghazal.com">Website</a>
-
-<h1>Achraf Ghazal</h1>
-
-**Full-Stack Engineer · Rabat, Maroc**
-
-<br/>
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=1000&color=a78bfa&center=true&vCenter=true&width=500&lines=Full-Stack+Engineer;Laravel+%7C+React+%7C+Next.js+%7C+Node.js;Automating+with+Python+%26+AI;Open+to+collaboration+%26+new+opportunities)](https://git.io/typing-svg)
+<img src="https://raw.githubusercontent.com/Ghazalachraf/Ghazalachraf/main/assets/identity.svg" width="100%" alt="Achraf Ghazal, Full-Stack Engineer, Rabat, Maroc"/>
 
 <br/>
 
@@ -43,10 +35,6 @@
 ---
 
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/Ghazalachraf/Ghazalachraf/main/assets/core-stack.svg" width="100%" alt="Core stack: TypeScript, Next.js, React, Tailwind CSS, Supabase, PostgreSQL, Laravel"/>
-
-<br/>
 
 <img src="https://raw.githubusercontent.com/Ghazalachraf/Ghazalachraf/main/assets/technologies.svg" width="100%" alt="Technologies: Python, JavaScript, PHP, Java, HTML5, CSS3, Node.js, Bootstrap, Sass, MySQL, MongoDB, MariaDB, Oracle, Figma, Git, Linux, Docker, Jira, Google Analytics, WordPress, Bedrock, PrestaShop, Odoo, Agile, Scrum, Kanban, SEO, SWOT, Benchmarking"/>
 
