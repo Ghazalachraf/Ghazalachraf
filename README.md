@@ -6,7 +6,7 @@
 
 <h1>Achraf Ghazal</h1>
 
-**Full-Stack Engineer · Ifrane | Rabat, Maroc**
+**Full-Stack Engineer ·Rabat, Maroc**
 
 <br/>
 
